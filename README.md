@@ -19,7 +19,7 @@
             <p>
                 Je suis étudiant à l’EMITE Université Fianarantsoa depuis 2025.
                 Nouveau bachelier 2025 à Ikalamavony.
-                Passionné par l’informatique, le développement web et la technologie.
+                mention l’informatique, le développement web et la technologie.
             </p>
         </div>
     </section>
@@ -48,7 +48,7 @@
 
     <section>
         <h2>Contact</h2>
-        <p>Email : tonemail@example.com</p>
+        <p>Email : jeanodilonr2@gmail.com</p><tel:0387797857</p>
     </section>
 
     <footer>
